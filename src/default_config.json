@@ -1,5 +1,5 @@
 {
-  "_about": "Setup for the Rust desktop dashboard (clock_widget.exe). Edit widget_config.json next to the program and restart. Missing keys fall back to these defaults. Set a card to false under cards to hide it. Cards with nothing to show (servers, sites, bots, verse, quick_launch) stay hidden until you configure them.",
+  "_about": "Setup for the Rust desktop dashboard (clock_widget.exe). Edit widget_config.json next to the program and restart. Missing keys fall back to these defaults. Set a card to false under cards to hide it. Cards with nothing to show (servers, sites, bots) stay hidden until you configure them.",
   "look": {
     "scale": 1.0,
     "margin": 8,
@@ -199,7 +199,7 @@
   },
   "verse": {
     "language": "en",
-    "api_url": "",
+    "api_url": "https://mac.edennexus.in/api/{lang}/votd.json",
     "refresh_seconds": 3600
   },
   "quick_launch": [
