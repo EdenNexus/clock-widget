@@ -1,0 +1,176 @@
+{
+  "_about": "Test fixture: a fully configured dashboard (3 servers, 7 sites, 12 bots, verse, 6 launchers) with placeholder data. The layout test copies it to a temp folder.",
+  "verse": {
+    "language": "en",
+    "api_url": "https://example.org/api/{lang}/votd.json",
+    "refresh_seconds": 3600
+  },
+  "quick_launch": [
+    {
+      "label": "App 1",
+      "glyph": "A1",
+      "command": [
+        "explorer.exe"
+      ],
+      "cwd": null,
+      "console": false
+    },
+    {
+      "label": "App 2",
+      "glyph": "A2",
+      "command": [
+        "explorer.exe"
+      ],
+      "cwd": null,
+      "console": false
+    },
+    {
+      "label": "App 3",
+      "glyph": "A3",
+      "command": [
+        "explorer.exe"
+      ],
+      "cwd": null,
+      "console": false
+    },
+    {
+      "label": "App 4",
+      "glyph": "A4",
+      "command": [
+        "explorer.exe"
+      ],
+      "cwd": null,
+      "console": false
+    },
+    {
+      "label": "App 5",
+      "glyph": "A5",
+      "command": [
+        "explorer.exe"
+      ],
+      "cwd": null,
+      "console": false
+    },
+    {
+      "label": "App 6",
+      "glyph": "A6",
+      "command": [
+        "explorer.exe"
+      ],
+      "cwd": null,
+      "console": false
+    }
+  ],
+  "servers": {
+    "refresh_seconds": 60,
+    "checks": [
+      {
+        "name": "server-1",
+        "type": "tcp",
+        "host": "192.0.2.1",
+        "port": 22
+      },
+      {
+        "name": "server-2",
+        "type": "tcp",
+        "host": "192.0.2.2",
+        "port": 22
+      },
+      {
+        "name": "server-3",
+        "type": "tcp",
+        "host": "192.0.2.3",
+        "port": 22
+      },
+      {
+        "name": "site-1",
+        "type": "http",
+        "url": "https://example.org/1"
+      },
+      {
+        "name": "site-2",
+        "type": "http",
+        "url": "https://example.org/2"
+      },
+      {
+        "name": "site-3",
+        "type": "http",
+        "url": "https://example.org/3"
+      },
+      {
+        "name": "site-4",
+        "type": "http",
+        "url": "https://example.org/4"
+      },
+      {
+        "name": "site-5",
+        "type": "http",
+        "url": "https://example.org/5"
+      },
+      {
+        "name": "site-6",
+        "type": "http",
+        "url": "https://example.org/6"
+      },
+      {
+        "name": "site-7",
+        "type": "http",
+        "url": "https://example.org/7"
+      }
+    ]
+  },
+  "bots": {
+    "refresh_seconds": 60,
+    "ssh_host": "example-host",
+    "items": [
+      {
+        "name": "Bot 1",
+        "service": "bot-001-auto"
+      },
+      {
+        "name": "Bot 2",
+        "service": "bot-002-auto"
+      },
+      {
+        "name": "Bot 3",
+        "service": "bot-003-auto"
+      },
+      {
+        "name": "Bot 4",
+        "service": "bot-004-auto"
+      },
+      {
+        "name": "Bot 5",
+        "service": "bot-005-auto"
+      },
+      {
+        "name": "Bot 6",
+        "service": "bot-006-auto"
+      },
+      {
+        "name": "Bot 7",
+        "service": "bot-007-auto"
+      },
+      {
+        "name": "Bot 8",
+        "service": "bot-008-auto"
+      },
+      {
+        "name": "Bot 9",
+        "service": "bot-009-auto"
+      },
+      {
+        "name": "Bot 10",
+        "service": "bot-010-auto"
+      },
+      {
+        "name": "Bot 11",
+        "service": "bot-011-auto"
+      },
+      {
+        "name": "Manager",
+        "service": "manager"
+      }
+    ]
+  }
+}

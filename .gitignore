@@ -1,0 +1,14 @@
+target/
+clock_widget.exe
+legacy_python/
+# your own setup and caches live next to the program and stay on your PC
+widget_config.json
+widget_config.json.*
+screentime.json
+verse_cache.json
+verse_pref.json
+weather_cache.json
+weather_config.json
+error.log
+bench.txt
+!tests/fixture/widget_config.json

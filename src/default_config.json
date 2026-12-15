@@ -1,0 +1,316 @@
+{
+  "_about": "Setup for the Rust desktop dashboard (clock_widget.exe). Edit widget_config.json next to the program and restart. Missing keys fall back to these defaults. Set a card to false under cards to hide it. Cards with nothing to show (servers, sites, bots, verse, quick_launch) stay hidden until you configure them.",
+  "look": {
+    "scale": 1.0,
+    "margin": 8,
+    "gap": 8,
+    "smooth_seconds": false,
+    "glass_radius": 28,
+    "glass_blur": 10,
+    "glass_darken": 0.58,
+    "glass_tint": [
+      8,
+      10,
+      14
+    ],
+    "glass_frost": 0.03,
+    "glass_sheen": 0.13,
+    "glass_edge": 0
+  },
+  "panel": {
+    "enabled": false,
+    "pad": 6,
+    "radius": 40,
+    "darken": 0.42,
+    "frost": 0.05,
+    "sheen": 0.14,
+    "edge": 110
+  },
+  "theme": {
+    "key": "#010101",
+    "text": "#ffffff",
+    "sub": "#c6d2de",
+    "line": "#8fa0b2",
+    "dark": "#1b2733",
+    "second_hand": "#ffffff",
+    "good": "#7ee787",
+    "bad": "#ff6b6b",
+    "sun": "#ffcf5a",
+    "cloud": "#f4f7fb",
+    "rain": "#7cc4ff",
+    "snow": "#ffffff",
+    "font": "Segoe UI",
+    "font_semibold": "Segoe UI Semibold",
+    "font_light": "Segoe UI Light",
+    "font_bold": "Segoe UI Bold",
+    "font_serif": "Georgia",
+    "font_malayalam": "Nirmala UI"
+  },
+  "card_heights": {
+    "music": 152,
+    "sound_brightness": 116,
+    "battery": 70,
+    "wifi": 70,
+    "devices": 86,
+    "disks": 86,
+    "sun": 62,
+    "network": 62,
+    "clipboard": 148,
+    "screen_time": 168,
+    "verse": 120,
+    "quick_launch": 88,
+    "servers": 128
+  },
+  "layout": {
+    "columns": [
+      [
+        {
+          "title": "group.time_weather",
+          "builder": "time"
+        },
+        {
+          "title": "group.sun",
+          "rows": [
+            [
+              "sun"
+            ]
+          ]
+        },
+        {
+          "title": "group.servers",
+          "rows": [
+            [
+              "servers"
+            ],
+            [
+              "sites"
+            ],
+            [
+              "bots"
+            ],
+            [
+              "crypto"
+            ]
+          ]
+        }
+      ],
+      [
+        {
+          "title": "group.daily",
+          "rows": [
+            [
+              "verse"
+            ]
+          ]
+        },
+        {
+          "title": "group.apps",
+          "rows": [
+            [
+              "quick_launch"
+            ]
+          ]
+        },
+        {
+          "title": "group.media",
+          "rows": [
+            [
+              "music",
+              "sound_brightness"
+            ]
+          ]
+        },
+        {
+          "title": "group.connectivity",
+          "rows": [
+            [
+              "battery",
+              "wifi"
+            ],
+            [
+              "network"
+            ],
+            [
+              "devices"
+            ],
+            [
+              "disks"
+            ]
+          ]
+        },
+        {
+          "title": "group.activity",
+          "rows": [
+            [
+              "clipboard",
+              "screen_time"
+            ],
+            [
+              "processes"
+            ]
+          ]
+        }
+      ]
+    ]
+  },
+  "position": {
+    "x": null,
+    "y": null
+  },
+  "cards": {
+    "music": true,
+    "battery": true,
+    "wifi": true,
+    "screen_time": true,
+    "sound_brightness": true,
+    "crypto": false,
+    "devices": true,
+    "clipboard": true,
+    "processes": true,
+    "verse": true,
+    "quick_launch": true,
+    "servers": true,
+    "sites": true,
+    "bots": true,
+    "disks": true,
+    "sun": true,
+    "network": true
+  },
+  "clocks": [
+    {
+      "label": "",
+      "timezone": null,
+      "size": 225
+    },
+    {
+      "label": "BERLIN",
+      "timezone": "Europe/Berlin"
+    },
+    {
+      "label": "LONDON",
+      "timezone": "Europe/London"
+    }
+  ],
+  "calendar": {
+    "week_starts_on": "sunday"
+  },
+  "weather": {
+    "refresh_seconds": 3600
+  },
+  "verse": {
+    "language": "en",
+    "api_url": "",
+    "refresh_seconds": 3600
+  },
+  "quick_launch": [
+    {
+      "label": "Explorer",
+      "glyph": "EX",
+      "command": [
+        "explorer.exe"
+      ],
+      "cwd": null,
+      "console": false
+    },
+    {
+      "label": "Edge",
+      "glyph": "ED",
+      "command": [
+        "cmd",
+        "/c",
+        "start",
+        "",
+        "msedge"
+      ],
+      "cwd": null,
+      "console": false
+    },
+    {
+      "label": "Settings",
+      "glyph": "ST",
+      "command": [
+        "cmd",
+        "/c",
+        "start",
+        "",
+        "ms-settings:"
+      ],
+      "cwd": null,
+      "console": false
+    },
+    {
+      "label": "Calculator",
+      "glyph": "CA",
+      "command": [
+        "calc.exe"
+      ],
+      "cwd": null,
+      "console": false
+    }
+  ],
+  "processes": {
+    "rows": 5,
+    "refresh_seconds": 2.0
+  },
+  "clipboard": {
+    "keep": 3
+  },
+  "screen_time": {
+    "idle_limit_seconds": 180,
+    "ignore": [
+      "explorer: Program Manager",
+      "explorer:"
+    ],
+    "app_names": {
+      "msedge": "Edge",
+      "chrome": "Chrome",
+      "firefox": "Firefox",
+      "claude": "Claude",
+      "WindowsTerminal": "Terminal",
+      "explorer": "Explorer",
+      "Code": "VS Code",
+      "WINWORD": "Word",
+      "EXCEL": "Excel",
+      "POWERPNT": "PowerPoint",
+      "Telegram": "Telegram",
+      "WhatsApp": "WhatsApp"
+    }
+  },
+  "crypto": {
+    "refresh_seconds": 60,
+    "coins": [
+      {
+        "symbol": "BTC",
+        "binance": "BTCUSDT",
+        "coingecko": "bitcoin"
+      },
+      {
+        "symbol": "ETH",
+        "binance": "ETHUSDT",
+        "coingecko": "ethereum"
+      }
+    ]
+  },
+  "servers": {
+    "refresh_seconds": 60,
+    "checks": []
+  },
+  "bots": {
+    "refresh_seconds": 60,
+    "ssh_host": "",
+    "items": []
+  },
+  "disks": {
+    "refresh_seconds": 30,
+    "max_drives": 4
+  },
+  "now_playing": {
+    "refresh_seconds": 3.0
+  },
+  "battery_wifi": {
+    "refresh_seconds": 5.0
+  },
+  "devices": {
+    "refresh_seconds": 60.0
+  }
+}
